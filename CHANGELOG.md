@@ -1,5 +1,8 @@
 ## 4.2.0 (Unreleased)
 
+BUG FIXES:
+* resourcemanager: added a 10s wait after `google_service_account_key` creation to attempt to mitigate eventual consistency issues resulting in a `Root resource was present, but now absent` error.
+
 ## 4.1.0 (November 15, 2021)
 
 IMPROVEMENTS:
