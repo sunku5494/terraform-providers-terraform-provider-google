@@ -1,3 +1,11 @@
+## 4.5.0-openshift-patched (Downstream Only)
+
+**NOTE**: This is a downstream-only branch with backported fixes for OpenShift compatibility.
+Do not merge to upstream. Based on upstream v4.5.0.
+
+BUG FIXES:
+* resourcemanager: added a 10s wait after `google_service_account_key` creation to attempt to mitigate eventual consistency issues resulting in a `Root resource was present, but now absent` error. (Backported from upstream [#18566](https://github.com/hashicorp/terraform-provider-google/pull/18566))
+
 ## 4.5.0 (Unreleased)
 
 FEATURES:
